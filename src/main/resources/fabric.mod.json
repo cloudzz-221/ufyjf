@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "nowplaying",
+  "version": "${version}",
+  "name": "Now Playing",
+  "description": "Spotify player with controls, synced 3D lyrics in the world, and TikFinity follower alerts, all configured from one menu (J).",
+  "environment": "client",
+  "entrypoints": { "client": ["com.nowplaying.NowPlayingClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
